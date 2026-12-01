@@ -1,66 +1,6 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Aftab Hussain Miranda — Senior Software Engineer, Forward Deployed Engineer, Tech Lead" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/wafto/"><img src="https://img.shields.io/badge/LinkedIn-wafto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:wafto.mx@gmail.com"><img src="https://img.shields.io/badge/Email-wafto.mx%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/wafto/"><img src="https://img.shields.io/badge/LeetCode-wafto-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Open_to-Forward_Deployed_%26_Tech_Lead_roles-34D399?style=flat-square" alt="Open to Forward Deployed and Tech Lead roles">
-  <img src="https://img.shields.io/badge/Remote-Mexico_City_(UTC−6)-38BDF8?style=flat-square" alt="Remote from Mexico City, UTC−6">
-</p>
-
 <h3 align="center">I sit with the client, make the architecture calls, and ship the code.</h3>
 
-I turn ambiguous business requirements into reliable software. For **11 years** I co-founded and led engineering at a software consultancy, shipping web and mobile products for **10+ clients**, including **government and education** organizations. My sweet spot is **backend engineering, APIs, integrations, and applied AI**.
-
-## What I bring to a team
-
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <h4>🧭 Forward deployed</h4>
-      I lead discovery with stakeholders, turn fuzzy needs into a technical design, and own delivery through production.
-      <ul>
-        <li><b>10+ clients</b>, including a federal agency (SADER) and El Colegio de México</li>
-        <li>Integrations with Stripe, PayPal, BBVA, ERPs, and custom client services</li>
-        <li>At Linio, built the integration layer for a storefront launched in <b>4 countries</b> and cut frontend build time by <b>50%</b></li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <h4>🤖 Applied AI &amp; scale</h4>
-      I put LLMs into real workflows and keep systems standing under load.
-      <ul>
-        <li>LLM pipeline with OpenAI, AWS Textract, and Google Vision across <b>100,000+ products</b>: <b>80–90%</b> less manual data entry</li>
-        <li>Stopped crashes on an LMS with <b>2,000+ concurrent users</b> via stateless sessions, read/write split, and caching</li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <h4>🛠️ Technical leadership</h4>
-      I set the stack and standards, review code, coach engineers, and hire.
-      <ul>
-        <li>Led up to <b>15 engineers</b>, reviewed <b>10+ PRs a week</b>, ran <b>50+ interviews</b></li>
-        <li>Auth0 across <b>12 applications</b></li>
-        <li>Passed an <b>Aikido</b> security audit with zero critical or medium findings</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-## By the numbers
-
-<table>
-  <tr>
-    <td align="center" width="20%"><h3>15+</h3>years building production software</td>
-    <td align="center" width="20%"><h3>20+</h3>web and mobile projects shipped</td>
-    <td align="center" width="20%"><h3>80–90%</h3>less manual data entry with an LLM pipeline</td>
-    <td align="center" width="20%"><h3>2,000+</h3>concurrent users on an LMS I stabilized</td>
-    <td align="center" width="20%"><h3>15</h3>engineers led and coached</td>
-  </tr>
-</table>
+I turn ambiguous business requirements into reliable software. For **12 years** I co-founded and led engineering at a software consultancy, shipping web and mobile products for **10+ clients**, including **government and education** organizations. My sweet spot is **backend engineering, APIs, integrations, and applied AI**.
 
 ## Selected work
 
@@ -118,11 +58,3 @@ I use **Claude Code and OpenAI Codex** every day for planning, implementation, d
 
 🎬 Away from the keyboard, I'm watching movies, TV shows, and anime, or dancing. 💃
 
----
-
-<h3 align="center">Have an ambiguous problem that needs to become working software?</h3>
-
-<p align="center">
-  <a href="mailto:wafto.mx@gmail.com"><img src="https://img.shields.io/badge/Email_me-wafto.mx%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
-  <a href="https://www.linkedin.com/in/wafto/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-</p>
