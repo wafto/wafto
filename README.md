@@ -35,10 +35,37 @@ I keep my problem-solving sharp with regular practice. Solutions live in [leetco
 
 ## Tech stack
 
+<!-- tech-stack:start -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,nodejs,graphql,mysql,postgres,redis,mongodb,ts&perline=11" alt="PHP, Laravel, Python, FastAPI, Node.js, GraphQL, MySQL, PostgreSQL, Redis, MongoDB, TypeScript"><br>
-  <img src="https://skillicons.dev/icons?i=js,vue,angular,react,flutter,dart,tailwind,aws,docker,githubactions,linux&perline=11" alt="JavaScript, Vue, Angular, React, Flutter, Dart, Tailwind CSS, AWS, Docker, GitHub Actions, Linux">
+  <sub><b>BACKEND</b></sub>
+  <br>
+  <img src="assets/tech-stack/php.svg" width="40" height="40" alt="PHP" title="PHP">
+  <img src="assets/tech-stack/laravel.svg" width="40" height="40" alt="Laravel" title="Laravel">
+  <img src="assets/tech-stack/python.svg" width="40" height="40" alt="Python" title="Python">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/dark/fastapi.svg"><img src="assets/tech-stack/fastapi.svg" width="40" height="40" alt="FastAPI" title="FastAPI"></picture>
+  <img src="assets/tech-stack/nodejs.svg" width="40" height="40" alt="Node.js" title="Node.js">
+  <img src="assets/tech-stack/graphql.svg" width="40" height="40" alt="GraphQL" title="GraphQL">
 </p>
+<p align="center">
+  <sub><b>DATA &amp; AI</b></sub>
+  <br>
+  <img src="assets/tech-stack/postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/tech-stack/mysql.svg" width="40" height="40" alt="MySQL" title="MySQL">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/dark/redis.svg"><img src="assets/tech-stack/redis.svg" width="40" height="40" alt="Redis" title="Redis"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/dark/openai.svg"><img src="assets/tech-stack/openai.svg" width="40" height="40" alt="OpenAI" title="OpenAI"></picture>
+  <img src="assets/tech-stack/claude.svg" width="40" height="40" alt="Claude" title="Claude">
+</p>
+<p align="center">
+  <sub><b>FRONTEND, MOBILE &amp; CLOUD</b></sub>
+  <br>
+  <img src="assets/tech-stack/typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript">
+  <img src="assets/tech-stack/vuejs.svg" width="40" height="40" alt="Vue" title="Vue">
+  <img src="assets/tech-stack/react.svg" width="40" height="40" alt="React" title="React">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/dark/flutter.svg"><img src="assets/tech-stack/flutter.svg" width="40" height="40" alt="Flutter" title="Flutter"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack/dark/aws.svg"><img src="assets/tech-stack/aws.svg" width="40" height="40" alt="AWS" title="AWS"></picture>
+  <img src="assets/tech-stack/docker.svg" width="40" height="40" alt="Docker" title="Docker">
+</p>
+<!-- tech-stack:end -->
 
 | Area | Technologies |
 | --- | --- |

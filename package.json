@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "tech-stack-icons": "^3.7.10"
+  },
+  "private": true,
+  "scripts": {
+    "icons": "node scripts/export-icons.mjs"
+  }
+}
