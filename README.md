@@ -13,7 +13,7 @@ I turn ambiguous business requirements into reliable software. For **12 years** 
 
 ## What I'm working on now
 
-- 📘 **[AI-Native SDLC Playbook](https://github.com/wafto/sdlc-playbook-v1):** how to build software when AI agents do much of the execution and humans own intent, judgment, and accountability. Specs as the primary artifact, verification as the bottleneck, context as infrastructure.
+- 🧰 **[wafto-skills](https://github.com/wafto/wafto-skills):** my Claude Code skills for AI-native development, where agents do the execution and humans own intent and judgment. They take a feature from a grilled-out intent to a design spec checked against brand, security, and UX policies, plus helpers for Conventional Commits and atomic-design UI components.
 - 🎬 **[Movie recommendations with RAG](https://github.com/wafto/movies-recommendation):** an experiment measuring how accurate retrieval-augmented generation with PostgreSQL vector embeddings (pgvector) can be for recommendations.
 
 ## Open source & practice
